@@ -1,0 +1,17 @@
+*{box-sizing:border-box}
+body{font-family:Inter, system-ui, -apple-system, Roboto, 'Helvetica Neue', Arial; background:#f6f8fa; color:#111; margin:0; padding:20px}
+.container{max-width:720px;margin:24px auto;background:#fff;padding:20px;border-radius:8px;box-shadow:0 6px 18px rgba(16,24,40,0.06)}
+h1{margin:0 0 18px 0;font-size:1.5rem}
+.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.controls label{font-size:0.85rem;margin-right:6px}
+.controls input[type=number]{width:120px;padding:8px;border:1px solid #dfe3e8;border-radius:6px}
+.controls select{padding:8px;border:1px solid #dfe3e8;border-radius:6px}
+.controls button{padding:8px 12px;border-radius:6px;border:none;background:#0366d6;color:#fff;cursor:pointer}
+.controls #swap{background:#6c757d}
+.status{margin-top:12px;color:#666}
+.output{margin-top:18px}
+.result{font-weight:600;font-size:1.25rem}
+.rate,.updated{color:#444;margin-top:6px}
+.error{color:#b00020;margin-top:12px}
+footer{margin-top:18px;font-size:0.85rem;color:#666}
+@media (max-width:520px){.controls{gap:6px}.controls input[type=number]{width:100%}.controls select{width:100%}}

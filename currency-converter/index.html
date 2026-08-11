@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Currency Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Currency Converter</h1>
+
+    <div class="controls">
+      <label for="amount">Amount</label>
+      <input type="number" id="amount" value="1" min="0" step="any" />
+
+      <label for="base">From</label>
+      <select id="base"></select>
+
+      <button id="swap" title="Swap currencies">↔</button>
+
+      <label for="target">To</label>
+      <select id="target"></select>
+
+      <button id="convert">Convert</button>
+    </div>
+
+    <div id="status" class="status"></div>
+
+    <div id="output" class="output">
+      <div id="result" class="result"></div>
+      <div id="rate" class="rate"></div>
+      <div id="updated" class="updated"></div>
+    </div>
+
+    <div id="error" class="error"></div>
+
+    <footer>
+      Data provided by <a href="https://exchangerate.host" target="_blank" rel="noopener">exchangerate.host</a>
+    </footer>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
